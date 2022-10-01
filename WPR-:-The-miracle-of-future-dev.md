@@ -1,4 +1,4 @@
-# The miracle of furure dev
+# The miracle of future dev
 
 ## Xamarin build requirements
 
