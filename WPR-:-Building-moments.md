@@ -12,7 +12,7 @@
     * FAudio
     * libtheorafile 
 
-### Android target 
+### Android (Mobile) target 
 
 - I also used the newest VS 2022 Preview to build this mind-blowing code. Plus I installet Avalonia extension from VS Marketplace
 - I "lost" all my code fixes because of I repeat to fork the original WPR (with ALL java bindings). I use this command (at cmd line):
