@@ -1,6 +1,6 @@
-# WPR :: Building moments
+# Building moments
 
-## Building 
+## Few notes on building  
 
 ### Windows (Desktop) target  
 
