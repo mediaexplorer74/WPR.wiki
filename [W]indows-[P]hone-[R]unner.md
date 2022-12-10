@@ -35,10 +35,13 @@ One of the reason that iOS build won't work can be these requirements. This is a
 ### Support for Sliverlight and Native applications
 Sliverlight is very massive, there needs to be a huge funding work. The core of this runner is dependent on FNA, which is already a very large codebase developed through out years.
 
-## Morden native applications:
+## Modern native applications
 
-If we are talking about W10M and Universal applications, you can just play it on your computer, buy a game through Microsoft Store
-But to talk specifically about native WP8 apps and games, a large number of them shipped with custom APIs provided by partners (Microsoft, Nokia, etc..) and is built to have binary code running on ARM processors. At that point, you should just make a emulator instead (I think spending effort for this is absurb in 2022, no one will use it)
+If we are talking about W10M and Universal applications, you can just play it on your computer (buy a game through Microsoft Store, and install it).
+
+But to talk specifically about native WP8 apps and games, a large number of them shipped with custom APIs provided by partners (Microsoft, Nokia, etc..) and is built to have binary code running on ARM processors. 
+
+At that point, you should just make a emulator instead (I think spending effort for this is absurb in 2022, no one will use it)
 => This repository with the original author will not go over that great length.
 
 ## This runner existence
