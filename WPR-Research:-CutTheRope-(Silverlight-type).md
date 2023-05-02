@@ -1,5 +1,34 @@
-WPR Research: CutTheRope (Silverlight type)
+# WPR Research: CutTheRope (Silverlight type)
 
+## Hack (patch) to obtain SL-type game installing
+
+WPR project - ApplicationInstaller.cs
+
+Find the code fragment:
+                if (!Enum.TryParse(runtimeTypeAttrb.Value, true, out ApplicationType runtimeTypeParsed))
+                {
+                   
+                    Debug.WriteLine
+                    (
+                        "[warn] " +
+                        ApplicationInstallError.NotSupportedAppType + " | " +
+                        "(" + runtimeTypeAttrb.Value +")" + 
+                        app + " | " +
+                        dataFolderProduct
+                    );
+
+                   // comment it for to obtain SL-type game installing
+                        return ( ApplicationInstallError.NotSupportedAppType, app,
+                           dataFolderProduct + ":" + runtimeTypeAttrb.Value );
+                }
+
+Comment return (...);
+
+Result:
+![image](https://user-images.githubusercontent.com/12032735/235611912-1bbf6735-483e-4ed7-b9e9-aedd943a135e.png)
+
+ 
+## Game Start Exception
 [ex] Game run error: 
 System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
  ---> System.MethodAccessException: Attempt by method 'CtrExpSlXna.App..ctor()' to access method 'WPR.WindowsCompability.Application..ctor()' failed.
@@ -12,3 +41,5 @@ System.Reflection.TargetInvocationException: Exception has been thrown by the ta
    at System.Activator.CreateInstance(Type type)
    at WPR.ApplicationLaunch.Start(Application app, Action`1 requestOrientation) in C:\Users\Admin\source\repos\WPR\Core\WPR\ApplicationLaunch.cs:line 83
    at WPR.UI.Views.MainWindowDesktop.<.ctor>b__1_0(Object sender, ApplicationLaunchRequestArgs args) in C:\Users\Admin\source\repos\WPR\UI\WPR.UI\Views\MainWindowDesktop.axaml.cs:line 47
+
+Possible reason: some WPR.WindowsCompability.Application..ctor method not found at WPR.WindowsCOmpatibility project - Application.cs
