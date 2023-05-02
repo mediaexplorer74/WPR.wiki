@@ -5,6 +5,7 @@
 WPR project - ApplicationInstaller.cs
 
 Find the code fragment:
+```
                 if (!Enum.TryParse(runtimeTypeAttrb.Value, true, out ApplicationType runtimeTypeParsed))
                 {
                    
@@ -21,7 +22,7 @@ Find the code fragment:
                         return ( ApplicationInstallError.NotSupportedAppType, app,
                            dataFolderProduct + ":" + runtimeTypeAttrb.Value );
                 }
-
+```
 Comment return (...);
 
 Result:
@@ -30,6 +31,7 @@ Result:
  
 ## Game Start Exception
 [ex] Game run error: 
+```
 System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
  ---> System.MethodAccessException: Attempt by method 'CtrExpSlXna.App..ctor()' to access method 'WPR.WindowsCompability.Application..ctor()' failed.
    at CtrExpSlXna.App..ctor()
@@ -41,5 +43,6 @@ System.Reflection.TargetInvocationException: Exception has been thrown by the ta
    at System.Activator.CreateInstance(Type type)
    at WPR.ApplicationLaunch.Start(Application app, Action`1 requestOrientation) in C:\Users\Admin\source\repos\WPR\Core\WPR\ApplicationLaunch.cs:line 83
    at WPR.UI.Views.MainWindowDesktop.<.ctor>b__1_0(Object sender, ApplicationLaunchRequestArgs args) in C:\Users\Admin\source\repos\WPR\UI\WPR.UI\Views\MainWindowDesktop.axaml.cs:line 47
+```
 
 Possible reason: some WPR.WindowsCompability.Application..ctor method not found at WPR.WindowsCOmpatibility project - Application.cs
